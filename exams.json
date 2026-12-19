@@ -7,5 +7,14 @@
     "code": "PHY1.001 / F261PHY1001.EXAM19",
     "room": "A21-8 - Hội trường Nguyễn Văn Hiệu (A21)",
     "note": "Lịch thi kết thúc học phần Kỳ 20261 (mang thẻ SV & có mặt trước 15p)"
+  },
+  {
+    "date": "2027-01-04",
+    "start": "13:00",
+    "end": "14:30",
+    "subject": "Lập trình cơ bản",
+    "code": "ICT1.002 / F261ICT1002.EXAM12",
+    "room": "A21-8 - Hội trường Nguyễn Văn Hiệu (A21)",
+    "note": "Thi viết (MCQ + tự luận ngắn, 50 phút); cấm điện thoại/smartwatch; mang thẻ SV & có mặt trước 15p"
   }
 ]
