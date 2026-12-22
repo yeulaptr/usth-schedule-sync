@@ -10,12 +10,21 @@
   },
   {
     "date": "2026-12-28",
-    "start": "10:00",
-    "end": "12:30",
+    "start": "13:00",
+    "end": "15:30",
     "subject": "Giải tích 1",
-    "code": "MAT1.001 / F261MAT1001.EXAM6",
-    "room": "2H-8 - Hội trường tầng 8",
+    "code": "MAT1.001 / F261MAT1001.EXAM12",
+    "room": "2H-1 - Hội trường tầng 1",
     "note": "Thi viết (cấm tài liệu, laptop & thiết bị điện tử); được mang máy tính bỏ túi & 1 tờ A4 viết tay 1 mặt (ghi họ tên + MSSV ở góc trên trái); nộp lại đề thi cùng bài làm & tờ A4; mang thẻ SV & có mặt trước 15p"
+  },
+  {
+    "date": "2026-12-30",
+    "start": "10:30",
+    "end": "12:00",
+    "subject": "Đại số tuyến tính",
+    "code": "MAT1.002 / F261MAT1002.EXAM7",
+    "room": "2H-1 - Hội trường tầng 1",
+    "note": "Thi viết tự luận (90 phút); cấm tuyệt đối tài liệu, điện thoại, laptop, máy tính bỏ túi (calculator) & thiết bị điện tử; mang thẻ SV & có mặt trước 15p"
   },
   {
     "date": "2027-01-04",
